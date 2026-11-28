@@ -15,8 +15,8 @@ I’m passionate about technology, artificial intelligence, software development
 ---
 
 ### 🚀 What I’m Building
-- **Clyrion** — An AI-powered workspace bringing AI models, agents, connected applications, coding, and team collaboration together in one platform.
-- **PARKITI** — A smart parking concept designed to improve urban parking experiences in Morocco.
+- **[Clyrion](https://clyrion.ai)** ([clyrion.com](https://clyrion.com)) — An AI-powered workspace bringing AI models, agents, connected applications, coding, and team collaboration together in one platform.
+- **[PARKITI](https://parkiti.app)** — A smart parking concept designed to improve urban parking experiences in Morocco.
 - **Other Projects** — Exploring digital products, web applications, technology, and business opportunities.
 
 ---
