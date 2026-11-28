@@ -1,7 +1,4 @@
 
-
-About Me
-
 I’m Ayoub Aouidate, a young entrepreneur and technology enthusiast from Marrakech, Morocco.
 
 I’m interested in technology, artificial intelligence, software development, startups, and building businesses. I believe in creating things rather than simply following traditional career paths.
